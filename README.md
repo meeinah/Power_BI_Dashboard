@@ -1,6 +1,6 @@
 # Data Jobs Dashboard w/ Power Bi
 
-![Dashboard Page 1](/Images/Project1_page1.PNG)
+![Dashboard Page 1](./Images/Project1_page1.PNG)
 
 
 ## Introduction
